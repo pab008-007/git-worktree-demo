@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { NAV_LINKS, BRAND } from '../data/navigation';
+import ThemeToggle from './ThemeToggle';
 
 function Navbar() {
     const [menuOpen, setMenuOpen] = useState(false);
@@ -11,6 +12,7 @@ function Navbar() {
                     <span className="navbar__logo" aria-hidden="true">◆</span>
                     <span className="navbar__brand-name">{BRAND.name}</span>
                 </a>
+                <ThemeToggle />
 
                 <button
                     className="navbar__toggle"
